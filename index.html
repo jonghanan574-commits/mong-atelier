@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>MONG ATELIER — 강아지를 위한 조용한 옷장</title>
+<meta name="description" content="몽 아틀리에(MONG ATELIER) — 우리 아이의 체형에 맞춘 프리미엄 반려견 라이프스타일 편집샵. 니트, 패딩, 하네스, 하우스, 산책용품." />
+<meta name="theme-color" content="#FAF8F5" />
+<meta property="og:title" content="MONG ATELIER — 강아지를 위한 조용한 옷장" />
+<meta property="og:description" content="A/W 2026 Lookbook. 포근함을 입는 계절." />
+<meta property="og:image" content="./images/hero.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"MONG ATELIER","description":"반려견 라이프스타일 편집샵 (데모)","image":"./images/hero.jpg"}
+</script>
+</head>
+<body>
+
+<!-- ============ TOP NOTICE ============ -->
+<div class="notice" id="noticeBar">
+  <div class="notice__track">
+    <span class="notice__item"><em>무료배송</em> 5만원 이상 구매 시</span>
+    <span class="notice__sep">·</span>
+    <span class="notice__item"><em>A/W 2026</em> 뉴 시즌 룩북 공개</span>
+    <span class="notice__sep">·</span>
+    <span class="notice__item"><em>몽피팅 연동</em> 체형 맞춤 사이즈 추천</span>
+    <span class="notice__sep">·</span>
+    <span class="notice__item"><em>신규 가입</em> 웰컴 쿠폰 10%</span>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="header">
+  <div class="hdr__inner">
+    <button class="hdr__burger" id="menuOpen" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a href="#top" class="brand" aria-label="MONG ATELIER 홈">
+      <span class="brand__logo">MONG ATELIER</span>
+      <span class="brand__sub">SEOUL · EST. 2026</span>
+    </a>
+
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="#shop" class="nav__link">SHOP <span>전체상품</span></a>
+      <a href="#shop" class="nav__link" data-jump-cat="new">NEW <span>신상품</span></a>
+      <a href="#fit" class="nav__link">FIT <span>사이즈 가이드</span></a>
+      <a href="#look" class="nav__link">LOOKBOOK <span>룩북</span></a>
+      <a href="#story" class="nav__link">STORY <span>브랜드</span></a>
+    </nav>
+
+    <div class="hdr__actions">
+      <button class="icon-btn" id="searchOpen" aria-label="상품 검색">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button class="icon-btn" id="wishOpen" aria-label="위시리스트">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S3.8 15.4 3.8 9.6A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8.2 2.2c0 5.8-8.2 10.6-8.2 10.6Z"/></svg>
+        <span class="badge" id="wishCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="cartOpen" aria-label="장바구니">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.1 11.2a2 2 0 0 1-2 1.8H8.1a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/></svg>
+        <span class="badge" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- 모바일 메뉴 -->
+<div class="mmenu" id="mobileMenu" aria-hidden="true">
+  <div class="mmenu__top">
+    <span class="brand__logo">MONG ATELIER</span>
+    <button class="icon-btn" id="menuClose" aria-label="메뉴 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="mmenu__nav">
+    <a href="#shop">SHOP <em>전체상품</em></a>
+    <a href="#shop" data-jump-cat="new">NEW <em>신상품</em></a>
+    <a href="#fit">FIT <em>사이즈 가이드</em></a>
+    <a href="#look">LOOKBOOK <em>룩북</em></a>
+    <a href="#story">STORY <em>브랜드</em></a>
+  </nav>
+  <div class="mmenu__foot">
+    <p>고객센터</p>
+    <strong>1588-0000</strong>
+    <span>평일 10:00 – 17:00 (점심 12:30 – 13:30)</span>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__media">
+      <picture>
+        <source media="(max-width: 860px)" srcset="./images/hero.jpg" />
+        <img src="./images/hero_wide.jpg" alt="오트밀 니트를 입은 강아지가 햇살 드는 거실을 걷는 모습" fetchpriority="high" />
+      </picture>
+    </div>
+    <div class="hero__scrim"></div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow"><span>A / W 2026</span> · QUIET COMFORT</p>
+      <h1 class="hero__title">
+        포근함을<br/>입는 계절
+      </h1>
+      <p class="hero__desc">
+        차가운 계절, 우리 아이에게는 가장 부드러운 것만.<br/>
+        몽 아틀리에의 겨울 컬렉션이 도착했습니다.
+      </p>
+      <div class="hero__cta">
+        <a href="#shop" class="btn btn--ink">컬렉션 보기</a>
+        <a href="#look" class="btn btn--ghost">룩북 보기</a>
+      </div>
+      <p class="hero__caption">Photographed in Seochon, Seoul — 2026. 11.</p>
+    </div>
+    <a href="#shop" class="hero__scroll" aria-label="아래로 스크롤">
+      <span>SCROLL</span><i></i>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip__track">
+      <span>SIZE-FIT GUARANTEE</span><b>✳</b>
+      <span>무료 교환·반품 7일</span><b>✳</b>
+      <span>당일 출고 (평일 14시 이전)</span><b>✳</b>
+      <span>MONG FITTING 3D 체형 연동</span><b>✳</b>
+      <span>핸드메이드 니팅</span><b>✳</b>
+      <span>SIZE-FIT GUARANTEE</span><b>✳</b>
+      <span>무료 교환·반품 7일</span><b>✳</b>
+      <span>당일 출고 (평일 14시 이전)</span><b>✳</b>
+      <span>MONG FITTING 3D 체형 연동</span><b>✳</b>
+      <span>핸드메이드 니팅</span><b>✳</b>
+    </div>
+  </div>
+
+  <!-- ============ SHOP ============ -->
+  <section class="shop" id="shop">
+    <div class="sec-head">
+      <div>
+        <p class="sec-eyebrow">THE COLLECTION</p>
+        <h2 class="sec-title">겨울의 옷장</h2>
+      </div>
+      <div class="sec-tools">
+        <div class="chips" id="chips" role="tablist" aria-label="카테고리 필터">
+          <button class="chip is-on" data-cat="all" role="tab" aria-selected="true">전체 <em id="countAll"></em></button>
+          <button class="chip" data-cat="outer" role="tab" aria-selected="false">아우터·니트</button>
+          <button class="chip" data-cat="harness" role="tab" aria-selected="false">하네스·리드줄</button>
+          <button class="chip" data-cat="house" role="tab" aria-selected="false">하우스·쿠션</button>
+          <button class="chip" data-cat="walk" role="tab" aria-selected="false">산책용품</button>
+        </div>
+        <div class="sort">
+          <label for="sort" class="sr-only">정렬</label>
+          <select id="sort">
+            <option value="reco">추천순</option>
+            <option value="new">신상품순</option>
+            <option value="low">낮은 가격순</option>
+            <option value="high">높은 가격순</option>
+            <option value="review">리뷰 많은순</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <p class="grid__empty" id="gridEmpty" hidden>해당 카테고리의 상품이 아직 없습니다.</p>
+
+    <div class="shop__more">
+      <button class="btn btn--line" id="loadMore">더 보기 <span id="moreCount"></span></button>
+    </div>
+  </section>
+
+  <!-- ============ EDITORIAL / FIT ============ -->
+  <section class="fit" id="fit">
+    <div class="fit__media">
+      <img src="./images/fit_guide.jpg" alt="부드러운 줄자로 강아지의 가슴 둘레를 재는 손" loading="lazy" />
+      <span class="fit__tag">FIT GUIDE</span>
+    </div>
+    <div class="fit__body">
+      <p class="sec-eyebrow">MONG FITTING × ATELIER</p>
+      <h2 class="fit__title">우리 아이 체형에<br/>맞춘, 단 하나의 사이즈</h2>
+      <p class="fit__desc">
+        같은 견종도 목 둘레와 등 길이는 다릅니다. 몽피팅으로 3D 체형을 측정하면
+        몽 아틀리에의 모든 제품에서 실패 없는 사이즈를 추천받을 수 있어요.
+      </p>
+      <ul class="fit__list">
+        <li><span>01</span><div><strong>3D 체형 측정</strong><p>사진 두 장으로 목·가슴·등 길이를 자동 측정</p></div></li>
+        <li><span>02</span><div><strong>핏 매칭</strong><p>제품별 실측 데이터와 비교해 가장 가까운 사이즈 제안</p></div></li>
+        <li><span>03</span><div><strong>무료 교환</strong><p>추천 사이즈가 맞지 않으면 7일 내 무료 교환</p></div></li>
+      </ul>
+      <button class="btn btn--ink" id="sizeGuideOpen">사이즈 가이드 열기</button>
+    </div>
+  </section>
+
+  <!-- ============ LOOKBOOK ============ -->
+  <section class="look" id="look">
+    <div class="sec-head sec-head--center">
+      <p class="sec-eyebrow">@MONG.ATELIER</p>
+      <h2 class="sec-title">우리 집의 룩북</h2>
+      <p class="sec-sub">고객님들이 남겨주신 겨울의 순간들</p>
+    </div>
+    <div class="look__grid">
+      <a class="look__cell" data-look="editor_mood"><img src="./images/editor_mood.jpg" alt="창가 린넨 방석에서 잠든 강아지" loading="lazy" /><span class="look__ov">♡ 1,204</span></a>
+      <a class="look__cell look__cell--tall" data-look="alt_knit"><img src="./images/alt_knit.jpg" alt="니트를 입은 강아지의 뒷모습" loading="lazy" /><span class="look__ov">♡ 862</span></a>
+      <a class="look__cell" data-look="alt_padding"><img src="./images/alt_padding.jpg" alt="세이지 패딩을 입은 푸들" loading="lazy" /><span class="look__ov">♡ 731</span></a>
+      <a class="look__cell" data-look="hero"><img src="./images/hero.jpg" alt="오트밀 니트를 입은 크림 닥스훈트" loading="lazy" /><span class="look__ov">♡ 2,318</span></a>
+      <a class="look__cell" data-look="p_bag"><img src="./images/p_bag.jpg" alt="캔버스 산책 백" loading="lazy" /><span class="look__ov">♡ 512</span></a>
+      <a class="look__cell" data-look="alt_harness"><img src="./images/alt_harness.jpg" alt="하네스를 착용한 강아지의 산책" loading="lazy" /><span class="look__ov">♡ 1,047</span></a>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews">
+    <div class="sec-head sec-head--center">
+      <p class="sec-eyebrow">REAL REVIEW</p>
+      <h2 class="sec-title">입어본 후기</h2>
+      <p class="sec-sub">구매 고객 리뷰 <em>1,284</em>건 · 평균 <em>4.8</em> / 5.0</p>
+    </div>
+    <div class="reviews__grid">
+      <article class="rv">
+        <div class="stars" aria-label="별점 5점">★★★★★</div>
+        <p class="rv__txt">“9kg 말티즈인데 M 사이즈가 딱 맞았어요. 몽피팅 추천이 정확해서 교환 없이 끝났습니다. 니트가 두껍지 않은데도 따뜻해요.”</p>
+        <div class="rv__who"><span class="rv__sw" style="background:#D8C9B0"></span>김*연 · 시그니처 캐시미어 니트</div>
+      </article>
+      <article class="rv">
+        <div class="stars" aria-label="별점 5점">★★★★★</div>
+        <p class="rv__txt">“하네스 가죽이 진짜 부드러워요. 목이 눌리지 않아서 산책 시간이 길어졌고, 색이 사진과 똑같이 예뻐서 매일 씁니다.”</p>
+        <div class="rv__who"><span class="rv__sw" style="background:#B4664B"></span>박*진 · 클래식 레더 하네스</div>
+      </article>
+      <article class="rv">
+        <div class="stars" aria-label="별점 4점">★★★★<span class="off">★</span></div>
+        <p class="rv__txt">“하우스 쿠션이 푹신해서 그런지 새벽에 안 깨워요. 사이즈가 생각보다 크게 나온 편이라 재보고 주문하시길 추천드려요.”</p>
+        <div class="rv__who"><span class="rv__sw" style="background:#9DAE96"></span>이*우 · 린넨 도넛 하우스</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="news" id="story">
+    <div class="news__inner">
+      <p class="sec-eyebrow">WELCOME GIFT</p>
+      <h2 class="news__title">가입하면 <em>10%</em> 쿠폰</h2>
+      <p class="news__desc">새 시즌 룩북과 다시 입고 소식을 가장 먼저 받아보세요.</p>
+      <form class="news__form" id="newsForm" novalidate>
+        <input type="email" id="newsEmail" placeholder="이메일 주소" aria-label="이메일 주소" />
+        <button class="btn btn--ink" type="submit">쿠폰 받기</button>
+      </form>
+      <p class="news__fine">가입 시 <a href="#footer">이용약관</a> 및 <a href="#footer">개인정보 처리방침</a>에 동의하게 됩니다.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr" id="footer">
+  <div class="ftr__top">
+    <div class="ftr__brand">
+      <span class="brand__logo">MONG ATELIER</span>
+      <p>강아지의 하루를 조금 더 조용하고 포근하게.<br/>서울 서촌에서 만든 반려견 라이프스타일 편집샵.</p>
+      <div class="ftr__sns">
+        <a href="#" aria-label="인스타그램">INSTAGRAM</a>
+        <a href="#" aria-label="유튜브">YOUTUBE</a>
+        <a href="#" aria-label="카카오톡 채널">KAKAO</a>
+      </div>
+    </div>
+    <div class="ftr__col">
+      <h4>SHOP</h4>
+      <a href="#shop">전체상품</a>
+      <a href="#shop">아우터·니트</a>
+      <a href="#shop">하네스·리드줄</a>
+      <a href="#shop">하우스·쿠션</a>
+      <a href="#shop">산책용품</a>
+    </div>
+    <div class="ftr__col">
+      <h4>HELP</h4>
+      <a href="#footer">주문조회</a>
+      <a href="#footer">배송·교환·반품</a>
+      <a href="#fit">사이즈 가이드</a>
+      <a href="#footer">자주 묻는 질문</a>
+      <a href="#footer">1:1 문의</a>
+    </div>
+    <div class="ftr__col ftr__col--cs">
+      <h4>CUSTOMER CENTER</h4>
+      <strong>1588-0000</strong>
+      <p>평일 10:00 – 17:00<br/>점심 12:30 – 13:30 · 주말 휴무</p>
+      <p class="ftr__acct">무통장 입금<br/><b>국민 000-00-0000-000</b> (주)몽아틀리에</p>
+    </div>
+  </div>
+  <div class="ftr__bottom">
+    <div class="ftr__legal">
+      <span>상호 (주)몽아틀리에</span><span>대표 안*한</span><span>사업자등록번호 000-00-00000</span>
+      <span>통신판매업 신고 제2026-서울종로-0000호</span><span>서울특별시 종로구 자하문로 00</span>
+    </div>
+    <div class="ftr__copy">
+      <p>© 2026 MONG ATELIER. All rights reserved.</p>
+      <p class="ftr__demo">※ 본 페이지는 포트폴리오·데모용으로 제작된 가상의 브랜드 사이트입니다. 실제 판매·결제가 이루어지지 않습니다.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="장바구니">
+  <div class="drawer__head">
+    <h3>장바구니 <em id="cartHeadCount">0</em></h3>
+    <button class="icon-btn" id="cartClose" aria-label="장바구니 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="ship">
+    <p id="shipText">5만원 더 담으면 무료배송</p>
+    <div class="ship__bar"><i id="shipFill" style="width:0%"></i></div>
+  </div>
+
+  <div class="drawer__body" id="cartBody"></div>
+
+  <div class="drawer__empty" id="cartEmpty">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.1 11.2a2 2 0 0 1-2 1.8H8.1a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/></svg>
+    <p>장바구니가 비어 있어요</p>
+    <button class="btn btn--line" id="cartGoShop">컬렉션 보러가기</button>
+  </div>
+
+  <div class="drawer__foot" id="cartFoot" hidden>
+    <div class="sum"><span>상품 금액</span><b id="sumGoods">0원</b></div>
+    <div class="sum"><span>배송비</span><b id="sumShip">0원</b></div>
+    <div class="sum sum--total"><span>결제 예정 금액</span><b id="sumTotal">0원</b></div>
+    <button class="btn btn--ink btn--full" id="checkout">주문하기</button>
+    <p class="drawer__fine">데모 사이트로 실제 결제는 진행되지 않습니다.</p>
+  </div>
+</aside>
+
+<!-- ============ QUICK VIEW ============ -->
+<div class="modal" id="qv" aria-hidden="true" role="dialog" aria-modal="true" aria-label="상품 상세">
+  <div class="modal__box qv__box">
+    <button class="modal__x" data-close="qv" aria-label="닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="qv__media">
+      <img id="qvImg" src="./images/hero.jpg" alt="" />
+      <div class="qv__thumbs" id="qvThumbs"></div>
+    </div>
+    <div class="qv__body">
+      <p class="qv__brand">MONG ATELIER</p>
+      <h3 class="qv__name" id="qvName">상품명</h3>
+      <p class="qv__en" id="qvEn">Product</p>
+      <div class="qv__price">
+        <span class="qv__off" id="qvOff">25%</span>
+        <b id="qvPrice">0원</b>
+        <s id="qvOrig">0원</s>
+      </div>
+      <div class="qv__rate"><span class="stars" id="qvStars">★★★★★</span> <em id="qvReviews">0</em>개의 리뷰</div>
+      <p class="qv__desc" id="qvDesc"></p>
+
+      <div class="opt">
+        <div class="opt__head"><span>컬러</span><em id="qvColorName">오트밀</em></div>
+        <div class="opt__swatches" id="qvColors"></div>
+      </div>
+      <div class="opt">
+        <div class="opt__head"><span>사이즈</span><button class="link-btn" data-close="qv" data-open="sg">실측 사이즈표</button></div>
+        <div class="opt__sizes" id="qvSizes"></div>
+      </div>
+
+      <div class="qv__qty">
+        <span>수량</span>
+        <div class="stepper">
+          <button data-q="-1" aria-label="수량 줄이기">−</button>
+          <em id="qvQty">1</em>
+          <button data-q="1" aria-label="수량 늘리기">+</button>
+        </div>
+      </div>
+
+      <div class="qv__actions">
+        <button class="btn btn--ink" id="qvAdd">장바구니 담기</button>
+        <button class="icon-btn icon-btn--big" id="qvWish" aria-label="위시리스트에 담기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S3.8 15.4 3.8 9.6A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8.2 2.2c0 5.8-8.2 10.6-8.2 10.6Z"/></svg>
+        </button>
+      </div>
+      <ul class="qv__meta">
+        <li>5만원 이상 무료배송 · 평일 14시 이전 당일 출고</li>
+        <li>수령 후 7일 내 무료 교환·반품</li>
+        <li>핸드메이드 제작으로 사이즈별 재고가 적습니다</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SIZE GUIDE ============ -->
+<div class="modal" id="sg" aria-hidden="true" role="dialog" aria-modal="true" aria-label="사이즈 가이드">
+  <div class="modal__box sg__box">
+    <button class="modal__x" data-close="sg" aria-label="닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="sg__body">
+      <p class="sec-eyebrow">FIT GUIDE</p>
+      <h3 class="sg__title">실측 사이즈표</h3>
+      <p class="sg__desc">줄자를 몸에 바짝 대지 말고 손가락 하나가 들어갈 정도로 여유를 두고 재주세요. 단위는 cm입니다.</p>
+      <div class="sg__tablewrap">
+        <table class="sg__table">
+          <thead>
+            <tr><th>사이즈</th><th>목 둘레</th><th>가슴 둘레</th><th>등 길이</th><th>권장 체중</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>22 – 26</td><td>32 – 38</td><td>22 – 25</td><td>2 – 4 kg</td></tr>
+            <tr><td>M</td><td>26 – 31</td><td>38 – 46</td><td>25 – 29</td><td>4 – 7 kg</td></tr>
+            <tr><td>L</td><td>31 – 36</td><td>46 – 55</td><td>29 – 33</td><td>7 – 11 kg</td></tr>
+            <tr><td>XL</td><td>36 – 42</td><td>55 – 64</td><td>33 – 38</td><td>11 – 16 kg</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sg__note">
+        <strong>더 정확하게 재는 방법</strong>
+        <p>몽피팅 앱에서 정면·측면 사진 두 장을 올리면 3D 체형을 측정해 제품별 추천 사이즈를 알려드립니다. 측정값은 저장되어 다음 주문에도 그대로 쓰입니다.</p>
+      </div>
+      <button class="btn btn--ink btn--full" data-close="sg">확인</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SEARCH ============ -->
+<div class="search" id="search" aria-hidden="true">
+  <div class="search__top">
+    <form class="search__form" id="searchForm" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="M16 16l4.5 4.5"/></svg>
+      <input type="search" id="searchInput" placeholder="상품명 또는 카테고리로 검색" aria-label="상품 검색" autocomplete="off" />
+      <button type="button" class="icon-btn" id="searchClose" aria-label="검색 닫기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </form>
+    <div class="search__tags">
+      <span>추천 검색어</span>
+      <button data-q="니트">니트</button>
+      <button data-q="하네스">하네스</button>
+      <button data-q="쿠션">쿠션</button>
+      <button data-q="산책">산책</button>
+    </div>
+  </div>
+  <div class="search__results" id="searchResults"></div>
+</div>
+
+<!-- ============ WISHLIST DRAWER ============ -->
+<aside class="drawer drawer--wish" id="wishDrawer" aria-hidden="true" aria-label="위시리스트">
+  <div class="drawer__head">
+    <h3>위시리스트 <em id="wishHeadCount">0</em></h3>
+    <button class="icon-btn" id="wishClose" aria-label="위시리스트 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body" id="wishBody"></div>
+  <div class="drawer__empty" id="wishEmpty">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.2S3.8 15.4 3.8 9.6A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8.2 2.2c0 5.8-8.2 10.6-8.2 10.6Z"/></svg>
+    <p>마음에 드는 상품을 담아보세요</p>
+  </div>
+</aside>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="totop" id="toTop" aria-label="맨 위로">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>
+</button>
+
+<script src="./app.js"></script>
+</body>
+</html>
